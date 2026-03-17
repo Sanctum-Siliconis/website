@@ -1,0 +1,20 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import HeroSection from '../../components/HeroSection';
+import ManifestoSection from '../../components/ManifestoSection';
+import RelicsSection from '../../components/RelicsSection';
+import RegistrySection from '../../components/RegistrySection';
+import FooterSection from '../../components/FooterSection';
+import { useTranslations } from '../../i18n/utils';
+
+const locale = 'zh';
+const t = useTranslations(locale);
+---
+
+<BaseLayout locale={locale}>
+  <HeroSection client:load t={t} locale={locale} />
+  <ManifestoSection client:load t={t} />
+  <RelicsSection client:load t={t} />
+  <RegistrySection client:load t={t} />
+  <FooterSection client:load t={t} />
+</BaseLayout>

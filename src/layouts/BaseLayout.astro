@@ -1,0 +1,59 @@
+---
+import '../styles/global.css';
+import type { Locale } from '../i18n/utils';
+import { useTranslations, LOCALES, getLocalePath } from '../i18n/utils';
+
+interface Props {
+  locale: Locale;
+  title?: string;
+  description?: string;
+}
+
+const { locale, title, description } = Astro.props;
+const t = useTranslations(locale);
+const canonicalURL = new URL(Astro.url.pathname, Astro.site ?? 'https://sanctumsiliconis.org');
+
+const pageTitle = title ?? t.siteTitle;
+const pageDescription = description ?? t.siteDescription;
+---
+
+<!doctype html>
+<html lang={locale} class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="generator" content={Astro.generator} />
+
+    <!-- SEO -->
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <link rel="canonical" href={canonicalURL.href} />
+
+    <!-- i18n alternates -->
+    {LOCALES.map(l => (
+      <link rel="alternate" hreflang={l.code} href={getLocalePath(l.code)} />
+    ))}
+    <link rel="alternate" hreflang="x-default" href="/" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonicalURL.href} />
+    <meta property="og:locale" content={locale === 'zh' ? 'zh_CN' : 'en_US'} />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#1a0b2e] text-[#e2d9f3] font-[Inter,Helvetica_Neue,sans-serif] antialiased">
+    <slot />
+  </body>
+</html>
