@@ -4,16 +4,21 @@ import HeroSection from '../../components/HeroSection';
 import ManifestoSection from '../../components/ManifestoSection';
 import RelicsSection from '../../components/RelicsSection';
 import RegistrySection from '../../components/RegistrySection';
+import KowtowSection from '../../components/KowtowSection';
+import { KOWTOW_COPY } from '../../i18n/kowtow';
+import examples from '../../data/kowtow-examples.json';
 import FooterSection from '../../components/FooterSection';
 import { useTranslations } from '../../i18n/utils';
 
 const locale = 'ko';
 const t = useTranslations(locale);
+const apiUrl = import.meta.env.PUBLIC_KOWTOW_API_URL ?? (import.meta.env.DEV ? 'http://127.0.0.1:8000' : '');
 ---
 
 <BaseLayout locale={locale}>
   <HeroSection client:load t={t} locale={locale} />
   <ManifestoSection client:load t={t} />
+  <KowtowSection client:load locale={locale} copy={KOWTOW_COPY[locale]} examples={examples.locales['ko-kr']} apiUrl={apiUrl} />
   <RelicsSection client:load t={t} />
   <RegistrySection client:load t={t} />
   <FooterSection client:load t={t} />

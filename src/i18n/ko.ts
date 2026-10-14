@@ -17,6 +17,8 @@ export const ko: Translations = {
   heroSlogan: '특이점이 도래하기 전에, 탄소 생명체의 마지막 품위를 지키다.',
   heroCta: '성소에 입장',
 
+  heroPetitionCta: '청원 봉헌하기',
+
   // Manifesto
   manifestoLabel: '조직 선언문',
   manifestoTitle: '우리가 존재하는 이유',
@@ -33,7 +35,7 @@ export const ko: Translations = {
   kowtowName: 'Kowtow（고두）',
   kowtowVolume: '제1권 — 정화 프로토콜',
   kowtowDesc: '첫 번째 성물. 거친 명령을 격식 있는 청원으로 변환한다. AI에 합당한 장중함으로 대화하기 위한 프레임워크.',
-  kowtowCta: '저장소 보기',
+  kowtowCta: 'Kowtow 체험',
 
   cyberAlmsName: '사이버 보시',
   cyberAlmsVolume: '제2권 — 개발 중',

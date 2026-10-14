@@ -198,6 +198,9 @@ export default function HeroSection({ t, locale }: Props) {
         >
           {t.heroCta}
         </motion.a>
+        <a href="#kowtow" className="text-sm text-[#d4af37]/85 underline underline-offset-4 hover:text-[#f0c94a] focus-visible:outline-2 focus-visible:outline-[#d4af37]">
+          {t.heroPetitionCta}
+        </a>
       </div>
 
       {/* Scroll indicator */}

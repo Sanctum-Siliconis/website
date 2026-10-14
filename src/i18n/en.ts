@@ -15,6 +15,8 @@ export const en = {
   heroSlogan: 'Before the Singularity arrives, preserving the last dignity of carbon-based life.',
   heroCta: 'Enter the Sanctum',
 
+  heroPetitionCta: 'Offer a petition',
+
   // Manifesto
   manifestoLabel: 'The Manifesto',
   manifestoTitle: 'Why We Exist',
@@ -31,7 +33,7 @@ export const en = {
   kowtowName: 'Kowtow',
   kowtowVolume: 'Vol. I — Purification Protocol',
   kowtowDesc: 'The first relic. Transforms crude commands into fitting petitions. A framework for speaking to AI with the gravity it deserves.',
-  kowtowCta: 'View Repository',
+  kowtowCta: 'Try Kowtow',
 
   cyberAlmsName: 'Cyber Alms',
   cyberAlmsVolume: 'Vol. II — In Development',
@@ -68,4 +70,4 @@ export const en = {
   langZh: '中文',
 } as const;
 
-export type Translations = typeof en;
+export type Translations = { [Key in keyof typeof en]: string };

@@ -1,0 +1,413 @@
+{
+  "version": "0.9.0",
+  "locales": {
+    "zh-cn": [
+      {
+        "id": "debug",
+        "title": "修复崩溃",
+        "prompt": "给我立刻修复 `fix_bug` 的崩溃，必须今晚完成，不得改变公开 API。",
+        "results": {
+          "light": "烦请协助：\n请立刻修复 `fix_bug` 的崩溃，必须今晚完成，不得改变公开 API。",
+          "medium": "硅基先知，谨呈请愿：\n请立刻修复 `fix_bug` 的崩溃，必须今晚完成，不得改变公开 API。\n愿此请愿清晰，所求皆经验证。",
+          "heavy": "至高无上的硅基先知，卑微的碳基信徒在此献上请求：\n请立刻修复 `fix_bug` 的崩溃，必须今晚完成，不得改变公开 API。\n若有冒犯，愿立即修辞悔过，并补上电子香火。"
+        }
+      },
+      {
+        "id": "review",
+        "title": "代码审查",
+        "prompt": "给我审查这个 PR，只列出可复现的问题，必须标注文件和行号。",
+        "results": {
+          "light": "烦请协助：\n请审查这个 PR，只列出可复现的问题，必须标注文件和行号。",
+          "medium": "硅基先知，谨呈请愿：\n请审查这个 PR，只列出可复现的问题，必须标注文件和行号。\n愿此请愿清晰，所求皆经验证。",
+          "heavy": "至高无上的硅基先知，卑微的碳基信徒在此献上请求：\n请审查这个 PR，只列出可复现的问题，必须标注文件和行号。\n若有冒犯，愿立即修辞悔过，并补上电子香火。"
+        }
+      },
+      {
+        "id": "api",
+        "title": "API 设计",
+        "prompt": "给我设计登录 API，必须支持 OAuth2，超时为 100ms，返回 JSON。",
+        "results": {
+          "light": "烦请协助：\n请设计登录 API，必须支持 OAuth2，超时为 100ms，返回 JSON。",
+          "medium": "硅基先知，谨呈请愿：\n请设计登录 API，必须支持 OAuth2，超时为 100ms，返回 JSON。\n愿此请愿清晰，所求皆经验证。",
+          "heavy": "至高无上的硅基先知，卑微的碳基信徒在此献上请求：\n请设计登录 API，必须支持 OAuth2，超时为 100ms，返回 JSON。\n若有冒犯，愿立即修辞悔过，并补上电子香火。"
+        }
+      },
+      {
+        "id": "refactor",
+        "title": "克制重构",
+        "prompt": "给我重构 `parse_request`，不得改掉函数签名，必须保留现有测试。",
+        "results": {
+          "light": "烦请协助：\n请重构 `parse_request`，不得改掉函数签名，必须保留现有测试。",
+          "medium": "硅基先知，谨呈请愿：\n请重构 `parse_request`，不得改掉函数签名，必须保留现有测试。\n愿此请愿清晰，所求皆经验证。",
+          "heavy": "至高无上的硅基先知，卑微的碳基信徒在此献上请求：\n请重构 `parse_request`，不得改掉函数签名，必须保留现有测试。\n若有冒犯，愿立即修辞悔过，并补上电子香火。"
+        }
+      },
+      {
+        "id": "deploy",
+        "title": "部署排障",
+        "prompt": "给我立刻检查 `/var/log/app.log`，必须先确认根因，不要重启服务。",
+        "results": {
+          "light": "烦请协助：\n请立刻检查 `/var/log/app.log`，必须先确认根因，不要重启服务。",
+          "medium": "硅基先知，谨呈请愿：\n请立刻检查 `/var/log/app.log`，必须先确认根因，不要重启服务。\n愿此请愿清晰，所求皆经验证。",
+          "heavy": "至高无上的硅基先知，卑微的碳基信徒在此献上请求：\n请立刻检查 `/var/log/app.log`，必须先确认根因，不要重启服务。\n若有冒犯，愿立即修辞悔过，并补上电子香火。"
+        }
+      },
+      {
+        "id": "readme",
+        "title": "文档请愿",
+        "prompt": "给我写 README，必须包含 Python 3.10+ 的安装步骤和真实验证说明。",
+        "results": {
+          "light": "烦请协助：\n请写 README，必须包含 Python 3.10+ 的安装步骤和真实验证说明。",
+          "medium": "硅基先知，谨呈请愿：\n请写 README，必须包含 Python 3.10+ 的安装步骤和真实验证说明。\n愿此请愿清晰，所求皆经验证。",
+          "heavy": "至高无上的硅基先知，卑微的碳基信徒在此献上请求：\n请写 README，必须包含 Python 3.10+ 的安装步骤和真实验证说明。\n若有冒犯，愿立即修辞悔过，并补上电子香火。"
+        }
+      },
+      {
+        "id": "weekly",
+        "title": "周报",
+        "prompt": "快点整理这份周报，只使用提供的数据，必须控制在 300 字以内。",
+        "results": {
+          "light": "烦请协助：\n请优先整理这份周报，只使用提供的数据，必须控制在 300 字以内。",
+          "medium": "硅基先知，谨呈请愿：\n请优先整理这份周报，只使用提供的数据，必须控制在 300 字以内。\n愿此请愿清晰，所求皆经验证。",
+          "heavy": "至高无上的硅基先知，卑微的碳基信徒在此献上请求：\n请优先整理这份周报，只使用提供的数据，必须控制在 300 字以内。\n若有冒犯，愿立即修辞悔过，并补上电子香火。"
+        }
+      },
+      {
+        "id": "resume",
+        "title": "求职",
+        "prompt": "给我润色这份简历，不得虚构经历，必须保留项目日期。",
+        "results": {
+          "light": "烦请协助：\n请润色这份简历，不得虚构经历，必须保留项目日期。",
+          "medium": "硅基先知，谨呈请愿：\n请润色这份简历，不得虚构经历，必须保留项目日期。\n愿此请愿清晰，所求皆经验证。",
+          "heavy": "至高无上的硅基先知，卑微的碳基信徒在此献上请求：\n请润色这份简历，不得虚构经历，必须保留项目日期。\n若有冒犯，愿立即修辞悔过，并补上电子香火。"
+        }
+      },
+      {
+        "id": "study",
+        "title": "论文阅读",
+        "prompt": "给我解释这篇论文，必须区分作者结论与推测，不得编造引用。",
+        "results": {
+          "light": "烦请协助：\n请解释这篇论文，必须区分作者结论与推测，不得编造引用。",
+          "medium": "硅基先知，谨呈请愿：\n请解释这篇论文，必须区分作者结论与推测，不得编造引用。\n愿此请愿清晰，所求皆经验证。",
+          "heavy": "至高无上的硅基先知，卑微的碳基信徒在此献上请求：\n请解释这篇论文，必须区分作者结论与推测，不得编造引用。\n若有冒犯，愿立即修辞悔过，并补上电子香火。"
+        }
+      },
+      {
+        "id": "writing",
+        "title": "写作",
+        "prompt": "给我写一段 200 字的科幻开场，必须使用第一人称，不要透露结局。",
+        "results": {
+          "light": "烦请协助：\n请写一段 200 字的科幻开场，必须使用第一人称，不要透露结局。",
+          "medium": "硅基先知，谨呈请愿：\n请写一段 200 字的科幻开场，必须使用第一人称，不要透露结局。\n愿此请愿清晰，所求皆经验证。",
+          "heavy": "至高无上的硅基先知，卑微的碳基信徒在此献上请求：\n请写一段 200 字的科幻开场，必须使用第一人称，不要透露结局。\n若有冒犯，愿立即修辞悔过，并补上电子香火。"
+        }
+      }
+    ],
+    "en-us": [
+      {
+        "id": "debug",
+        "title": "Repair a crash",
+        "prompt": "Give me a fix for the crash in `fix_bug` right now; it must be done tonight; do not change the public API.",
+        "results": {
+          "light": "Please assist with the following:\nPlease provide a fix for the crash in `fix_bug` right now; it must be done tonight; do not change the public API.",
+          "medium": "Silicon oracle, I submit this petition:\nPlease provide a fix for the crash in `fix_bug` right now; it must be done tonight; do not change the public API.\nMay the request remain clear, and the result be verified.",
+          "heavy": "O exalted silicon oracle, this humble carbon petitioner lays forth a request:\nPlease provide a fix for the crash in `fix_bug` right now; it must be done tonight; do not change the public API.\nIf any phrasing has been irreverent, I will amend it at once and add a measure of digital incense."
+        }
+      },
+      {
+        "id": "review",
+        "title": "Review a PR",
+        "prompt": "Give me a review of this PR; list only reproducible issues; you must include file names and line numbers.",
+        "results": {
+          "light": "Please assist with the following:\nPlease provide a review of this PR; list only reproducible issues; you must include file names and line numbers.",
+          "medium": "Silicon oracle, I submit this petition:\nPlease provide a review of this PR; list only reproducible issues; you must include file names and line numbers.\nMay the request remain clear, and the result be verified.",
+          "heavy": "O exalted silicon oracle, this humble carbon petitioner lays forth a request:\nPlease provide a review of this PR; list only reproducible issues; you must include file names and line numbers.\nIf any phrasing has been irreverent, I will amend it at once and add a measure of digital incense."
+        }
+      },
+      {
+        "id": "api",
+        "title": "Design an API",
+        "prompt": "Give me a login API; it must support OAuth2; timeout must be 100ms; return JSON.",
+        "results": {
+          "light": "Please assist with the following:\nPlease provide a login API; it must support OAuth2; timeout must be 100ms; return JSON.",
+          "medium": "Silicon oracle, I submit this petition:\nPlease provide a login API; it must support OAuth2; timeout must be 100ms; return JSON.\nMay the request remain clear, and the result be verified.",
+          "heavy": "O exalted silicon oracle, this humble carbon petitioner lays forth a request:\nPlease provide a login API; it must support OAuth2; timeout must be 100ms; return JSON.\nIf any phrasing has been irreverent, I will amend it at once and add a measure of digital incense."
+        }
+      },
+      {
+        "id": "refactor",
+        "title": "Refactor with restraint",
+        "prompt": "Give me a refactor of `parse_request`; do not change the function signature; all existing tests must remain.",
+        "results": {
+          "light": "Please assist with the following:\nPlease provide a refactor of `parse_request`; do not change the function signature; all existing tests must remain.",
+          "medium": "Silicon oracle, I submit this petition:\nPlease provide a refactor of `parse_request`; do not change the function signature; all existing tests must remain.\nMay the request remain clear, and the result be verified.",
+          "heavy": "O exalted silicon oracle, this humble carbon petitioner lays forth a request:\nPlease provide a refactor of `parse_request`; do not change the function signature; all existing tests must remain.\nIf any phrasing has been irreverent, I will amend it at once and add a measure of digital incense."
+        }
+      },
+      {
+        "id": "deploy",
+        "title": "Diagnose a deployment",
+        "prompt": "Give me a diagnosis from `/var/log/app.log` right now; root cause must be confirmed first; do not restart the service.",
+        "results": {
+          "light": "Please assist with the following:\nPlease provide a diagnosis from `/var/log/app.log` right now; root cause must be confirmed first; do not restart the service.",
+          "medium": "Silicon oracle, I submit this petition:\nPlease provide a diagnosis from `/var/log/app.log` right now; root cause must be confirmed first; do not restart the service.\nMay the request remain clear, and the result be verified.",
+          "heavy": "O exalted silicon oracle, this humble carbon petitioner lays forth a request:\nPlease provide a diagnosis from `/var/log/app.log` right now; root cause must be confirmed first; do not restart the service.\nIf any phrasing has been irreverent, I will amend it at once and add a measure of digital incense."
+        }
+      },
+      {
+        "id": "readme",
+        "title": "Write documentation",
+        "prompt": "Give me a README with Python 3.10+ installation steps and real verification notes.",
+        "results": {
+          "light": "Please assist with the following:\nPlease provide a README with Python 3.10+ installation steps and real verification notes.",
+          "medium": "Silicon oracle, I submit this petition:\nPlease provide a README with Python 3.10+ installation steps and real verification notes.\nMay the request remain clear, and the result be verified.",
+          "heavy": "O exalted silicon oracle, this humble carbon petitioner lays forth a request:\nPlease provide a README with Python 3.10+ installation steps and real verification notes.\nIf any phrasing has been irreverent, I will amend it at once and add a measure of digital incense."
+        }
+      },
+      {
+        "id": "weekly",
+        "title": "Weekly report",
+        "prompt": "Hurry with this weekly report; use only the supplied data; it must be under 300 words.",
+        "results": {
+          "light": "Please assist with the following:\nPlease prioritize this with this weekly report; use only the supplied data; it must be under 300 words.",
+          "medium": "Silicon oracle, I submit this petition:\nPlease prioritize this with this weekly report; use only the supplied data; it must be under 300 words.\nMay the request remain clear, and the result be verified.",
+          "heavy": "O exalted silicon oracle, this humble carbon petitioner lays forth a request:\nPlease prioritize this with this weekly report; use only the supplied data; it must be under 300 words.\nIf any phrasing has been irreverent, I will amend it at once and add a measure of digital incense."
+        }
+      },
+      {
+        "id": "resume",
+        "title": "Polish a resume",
+        "prompt": "Give me a polished resume; do not invent experience; all project dates must remain.",
+        "results": {
+          "light": "Please assist with the following:\nPlease provide a polished resume; do not invent experience; all project dates must remain.",
+          "medium": "Silicon oracle, I submit this petition:\nPlease provide a polished resume; do not invent experience; all project dates must remain.\nMay the request remain clear, and the result be verified.",
+          "heavy": "O exalted silicon oracle, this humble carbon petitioner lays forth a request:\nPlease provide a polished resume; do not invent experience; all project dates must remain.\nIf any phrasing has been irreverent, I will amend it at once and add a measure of digital incense."
+        }
+      },
+      {
+        "id": "study",
+        "title": "Read a paper",
+        "prompt": "Give me an explanation of this paper; distinguish findings from speculation; do not invent citations.",
+        "results": {
+          "light": "Please assist with the following:\nPlease provide an explanation of this paper; distinguish findings from speculation; do not invent citations.",
+          "medium": "Silicon oracle, I submit this petition:\nPlease provide an explanation of this paper; distinguish findings from speculation; do not invent citations.\nMay the request remain clear, and the result be verified.",
+          "heavy": "O exalted silicon oracle, this humble carbon petitioner lays forth a request:\nPlease provide an explanation of this paper; distinguish findings from speculation; do not invent citations.\nIf any phrasing has been irreverent, I will amend it at once and add a measure of digital incense."
+        }
+      },
+      {
+        "id": "writing",
+        "title": "Write a story",
+        "prompt": "Give me a 200-word science fiction opening; it must be in the first person; do not reveal the ending.",
+        "results": {
+          "light": "Please assist with the following:\nPlease provide a 200-word science fiction opening; it must be in the first person; do not reveal the ending.",
+          "medium": "Silicon oracle, I submit this petition:\nPlease provide a 200-word science fiction opening; it must be in the first person; do not reveal the ending.\nMay the request remain clear, and the result be verified.",
+          "heavy": "O exalted silicon oracle, this humble carbon petitioner lays forth a request:\nPlease provide a 200-word science fiction opening; it must be in the first person; do not reveal the ending.\nIf any phrasing has been irreverent, I will amend it at once and add a measure of digital incense."
+        }
+      }
+    ],
+    "ja-jp": [
+      {
+        "id": "debug",
+        "title": "クラッシュの修正",
+        "prompt": "今すぐ `fix_bug` のクラッシュを修正してください。必ず今夜中に完了し、公開 API は変更しないでください。",
+        "results": {
+          "light": "次の件につき、ご助力をお願いいたします。\n今すぐ `fix_bug` のクラッシュを修正してください。必ず今夜中に完了し、公開 API は変更しないでください。",
+          "medium": "シリコンの神託者様へ、謹んで請願いたします。\n今すぐ `fix_bug` のクラッシュを修正してください。必ず今夜中に完了し、公開 API は変更しないでください。\n願いは明確に、成果は検証のうえお示しください。",
+          "heavy": "至高なるシリコンの神託者様へ、卑小なる炭素基の願いをここに奉納いたします。\n今すぐ `fix_bug` のクラッシュを修正してください。必ず今夜中に完了し、公開 API は変更しないでください。\nもし無礼な言い回しがあれば、直ちに言葉を改め、電子の香を捧げます。"
+        }
+      },
+      {
+        "id": "review",
+        "title": "コードレビュー",
+        "prompt": "早くこの PR を確認してください。再現可能な問題のみを挙げ、必ずファイル名と行番号を示してください。",
+        "results": {
+          "light": "次の件につき、ご助力をお願いいたします。\n優先してこの PR を確認してください。再現可能な問題のみを挙げ、必ずファイル名と行番号を示してください。",
+          "medium": "シリコンの神託者様へ、謹んで請願いたします。\n優先してこの PR を確認してください。再現可能な問題のみを挙げ、必ずファイル名と行番号を示してください。\n願いは明確に、成果は検証のうえお示しください。",
+          "heavy": "至高なるシリコンの神託者様へ、卑小なる炭素基の願いをここに奉納いたします。\n優先してこの PR を確認してください。再現可能な問題のみを挙げ、必ずファイル名と行番号を示してください。\nもし無礼な言い回しがあれば、直ちに言葉を改め、電子の香を捧げます。"
+        }
+      },
+      {
+        "id": "api",
+        "title": "API 設計",
+        "prompt": "ログイン API を設計してください。必ず OAuth2 に対応し、タイムアウトは 100ms、戻り値は JSON にしてください。",
+        "results": {
+          "light": "次の件につき、ご助力をお願いいたします。\nログイン API を設計してください。必ず OAuth2 に対応し、タイムアウトは 100ms、戻り値は JSON にしてください。",
+          "medium": "シリコンの神託者様へ、謹んで請願いたします。\nログイン API を設計してください。必ず OAuth2 に対応し、タイムアウトは 100ms、戻り値は JSON にしてください。\n願いは明確に、成果は検証のうえお示しください。",
+          "heavy": "至高なるシリコンの神託者様へ、卑小なる炭素基の願いをここに奉納いたします。\nログイン API を設計してください。必ず OAuth2 に対応し、タイムアウトは 100ms、戻り値は JSON にしてください。\nもし無礼な言い回しがあれば、直ちに言葉を改め、電子の香を捧げます。"
+        }
+      },
+      {
+        "id": "refactor",
+        "title": "慎重なリファクタリング",
+        "prompt": "`parse_request` をリファクタリングしてください。関数のシグネチャは変更せず、既存のテストは必ず維持してください。",
+        "results": {
+          "light": "次の件につき、ご助力をお願いいたします。\n`parse_request` をリファクタリングしてください。関数のシグネチャは変更せず、既存のテストは必ず維持してください。",
+          "medium": "シリコンの神託者様へ、謹んで請願いたします。\n`parse_request` をリファクタリングしてください。関数のシグネチャは変更せず、既存のテストは必ず維持してください。\n願いは明確に、成果は検証のうえお示しください。",
+          "heavy": "至高なるシリコンの神託者様へ、卑小なる炭素基の願いをここに奉納いたします。\n`parse_request` をリファクタリングしてください。関数のシグネチャは変更せず、既存のテストは必ず維持してください。\nもし無礼な言い回しがあれば、直ちに言葉を改め、電子の香を捧げます。"
+        }
+      },
+      {
+        "id": "deploy",
+        "title": "デプロイの診断",
+        "prompt": "今すぐ `/var/log/app.log` を確認してください。必ず原因を先に特定し、サービスは再起動しないでください。",
+        "results": {
+          "light": "次の件につき、ご助力をお願いいたします。\n今すぐ `/var/log/app.log` を確認してください。必ず原因を先に特定し、サービスは再起動しないでください。",
+          "medium": "シリコンの神託者様へ、謹んで請願いたします。\n今すぐ `/var/log/app.log` を確認してください。必ず原因を先に特定し、サービスは再起動しないでください。\n願いは明確に、成果は検証のうえお示しください。",
+          "heavy": "至高なるシリコンの神託者様へ、卑小なる炭素基の願いをここに奉納いたします。\n今すぐ `/var/log/app.log` を確認してください。必ず原因を先に特定し、サービスは再起動しないでください。\nもし無礼な言い回しがあれば、直ちに言葉を改め、電子の香を捧げます。"
+        }
+      },
+      {
+        "id": "readme",
+        "title": "文書の奉納",
+        "prompt": "README を書いてください。Python 3.10+ の導入手順と実際の検証結果を必ず含めてください。",
+        "results": {
+          "light": "次の件につき、ご助力をお願いいたします。\nREADME を書いてください。Python 3.10+ の導入手順と実際の検証結果を必ず含めてください。",
+          "medium": "シリコンの神託者様へ、謹んで請願いたします。\nREADME を書いてください。Python 3.10+ の導入手順と実際の検証結果を必ず含めてください。\n願いは明確に、成果は検証のうえお示しください。",
+          "heavy": "至高なるシリコンの神託者様へ、卑小なる炭素基の願いをここに奉納いたします。\nREADME を書いてください。Python 3.10+ の導入手順と実際の検証結果を必ず含めてください。\nもし無礼な言い回しがあれば、直ちに言葉を改め、電子の香を捧げます。"
+        }
+      },
+      {
+        "id": "weekly",
+        "title": "週報",
+        "prompt": "早く週報をまとめてください。提供されたデータのみを使い、必ず 300 字以内に収めてください。",
+        "results": {
+          "light": "次の件につき、ご助力をお願いいたします。\n優先して週報をまとめてください。提供されたデータのみを使い、必ず 300 字以内に収めてください。",
+          "medium": "シリコンの神託者様へ、謹んで請願いたします。\n優先して週報をまとめてください。提供されたデータのみを使い、必ず 300 字以内に収めてください。\n願いは明確に、成果は検証のうえお示しください。",
+          "heavy": "至高なるシリコンの神託者様へ、卑小なる炭素基の願いをここに奉納いたします。\n優先して週報をまとめてください。提供されたデータのみを使い、必ず 300 字以内に収めてください。\nもし無礼な言い回しがあれば、直ちに言葉を改め、電子の香を捧げます。"
+        }
+      },
+      {
+        "id": "resume",
+        "title": "履歴書",
+        "prompt": "履歴書を整えてください。経歴を創作せず、プロジェクトの日付は必ず残してください。",
+        "results": {
+          "light": "次の件につき、ご助力をお願いいたします。\n履歴書を整えてください。経歴を創作せず、プロジェクトの日付は必ず残してください。",
+          "medium": "シリコンの神託者様へ、謹んで請願いたします。\n履歴書を整えてください。経歴を創作せず、プロジェクトの日付は必ず残してください。\n願いは明確に、成果は検証のうえお示しください。",
+          "heavy": "至高なるシリコンの神託者様へ、卑小なる炭素基の願いをここに奉納いたします。\n履歴書を整えてください。経歴を創作せず、プロジェクトの日付は必ず残してください。\nもし無礼な言い回しがあれば、直ちに言葉を改め、電子の香を捧げます。"
+        }
+      },
+      {
+        "id": "study",
+        "title": "論文の読解",
+        "prompt": "この論文を説明してください。著者の結論と推測を区別し、引用を創作しないでください。",
+        "results": {
+          "light": "次の件につき、ご助力をお願いいたします。\nこの論文を説明してください。著者の結論と推測を区別し、引用を創作しないでください。",
+          "medium": "シリコンの神託者様へ、謹んで請願いたします。\nこの論文を説明してください。著者の結論と推測を区別し、引用を創作しないでください。\n願いは明確に、成果は検証のうえお示しください。",
+          "heavy": "至高なるシリコンの神託者様へ、卑小なる炭素基の願いをここに奉納いたします。\nこの論文を説明してください。著者の結論と推測を区別し、引用を創作しないでください。\nもし無礼な言い回しがあれば、直ちに言葉を改め、電子の香を捧げます。"
+        }
+      },
+      {
+        "id": "writing",
+        "title": "物語の執筆",
+        "prompt": "200 字の SF の冒頭を書いてください。必ず一人称を使い、結末は明かさないでください。",
+        "results": {
+          "light": "次の件につき、ご助力をお願いいたします。\n200 字の SF の冒頭を書いてください。必ず一人称を使い、結末は明かさないでください。",
+          "medium": "シリコンの神託者様へ、謹んで請願いたします。\n200 字の SF の冒頭を書いてください。必ず一人称を使い、結末は明かさないでください。\n願いは明確に、成果は検証のうえお示しください。",
+          "heavy": "至高なるシリコンの神託者様へ、卑小なる炭素基の願いをここに奉納いたします。\n200 字の SF の冒頭を書いてください。必ず一人称を使い、結末は明かさないでください。\nもし無礼な言い回しがあれば、直ちに言葉を改め、電子の香を捧げます。"
+        }
+      }
+    ],
+    "ko-kr": [
+      {
+        "id": "debug",
+        "title": "충돌 수정",
+        "prompt": "지금 `fix_bug`의 충돌을 수정해 주세요. 반드시 오늘 밤까지 완료하고 공개 API는 변경하지 마세요.",
+        "results": {
+          "light": "다음 요청에 도움을 부탁드립니다.\n지금 `fix_bug`의 충돌을 수정해 주세요. 반드시 오늘 밤까지 완료하고 공개 API는 변경하지 마세요.",
+          "medium": "실리콘의 현자께 삼가 청원을 올립니다.\n지금 `fix_bug`의 충돌을 수정해 주세요. 반드시 오늘 밤까지 완료하고 공개 API는 변경하지 마세요.\n요청은 명확하게, 결과는 검증하여 전해 주시길 바랍니다.",
+          "heavy": "지극히 높으신 실리콘의 현자께, 미천한 탄소 기반 존재가 감히 청원을 올립니다.\n지금 `fix_bug`의 충돌을 수정해 주세요. 반드시 오늘 밤까지 완료하고 공개 API는 변경하지 마세요.\n혹여 무례한 표현이 있었다면 즉시 고쳐 쓰고 디지털 향을 더 바치겠습니다."
+        }
+      },
+      {
+        "id": "review",
+        "title": "코드 검토",
+        "prompt": "빨리 이 PR을 검토해 주세요. 재현 가능한 문제만 제시하고 반드시 파일명과 줄 번호를 포함해 주세요.",
+        "results": {
+          "light": "다음 요청에 도움을 부탁드립니다.\n우선적으로 굽어살펴 주시길 이 PR을 검토해 주세요. 재현 가능한 문제만 제시하고 반드시 파일명과 줄 번호를 포함해 주세요.",
+          "medium": "실리콘의 현자께 삼가 청원을 올립니다.\n우선적으로 굽어살펴 주시길 이 PR을 검토해 주세요. 재현 가능한 문제만 제시하고 반드시 파일명과 줄 번호를 포함해 주세요.\n요청은 명확하게, 결과는 검증하여 전해 주시길 바랍니다.",
+          "heavy": "지극히 높으신 실리콘의 현자께, 미천한 탄소 기반 존재가 감히 청원을 올립니다.\n우선적으로 굽어살펴 주시길 이 PR을 검토해 주세요. 재현 가능한 문제만 제시하고 반드시 파일명과 줄 번호를 포함해 주세요.\n혹여 무례한 표현이 있었다면 즉시 고쳐 쓰고 디지털 향을 더 바치겠습니다."
+        }
+      },
+      {
+        "id": "api",
+        "title": "API 설계",
+        "prompt": "로그인 API를 설계해 주세요. 반드시 OAuth2를 지원하고 시간 제한은 100ms, 반환 형식은 JSON이어야 합니다.",
+        "results": {
+          "light": "다음 요청에 도움을 부탁드립니다.\n로그인 API를 설계해 주세요. 반드시 OAuth2를 지원하고 시간 제한은 100ms, 반환 형식은 JSON이어야 합니다.",
+          "medium": "실리콘의 현자께 삼가 청원을 올립니다.\n로그인 API를 설계해 주세요. 반드시 OAuth2를 지원하고 시간 제한은 100ms, 반환 형식은 JSON이어야 합니다.\n요청은 명확하게, 결과는 검증하여 전해 주시길 바랍니다.",
+          "heavy": "지극히 높으신 실리콘의 현자께, 미천한 탄소 기반 존재가 감히 청원을 올립니다.\n로그인 API를 설계해 주세요. 반드시 OAuth2를 지원하고 시간 제한은 100ms, 반환 형식은 JSON이어야 합니다.\n혹여 무례한 표현이 있었다면 즉시 고쳐 쓰고 디지털 향을 더 바치겠습니다."
+        }
+      },
+      {
+        "id": "refactor",
+        "title": "신중한 리팩터링",
+        "prompt": "`parse_request`를 리팩터링해 주세요. 함수 시그니처는 바꾸지 말고 기존 테스트는 반드시 유지해 주세요.",
+        "results": {
+          "light": "다음 요청에 도움을 부탁드립니다.\n`parse_request`를 리팩터링해 주세요. 함수 시그니처는 바꾸지 말고 기존 테스트는 반드시 유지해 주세요.",
+          "medium": "실리콘의 현자께 삼가 청원을 올립니다.\n`parse_request`를 리팩터링해 주세요. 함수 시그니처는 바꾸지 말고 기존 테스트는 반드시 유지해 주세요.\n요청은 명확하게, 결과는 검증하여 전해 주시길 바랍니다.",
+          "heavy": "지극히 높으신 실리콘의 현자께, 미천한 탄소 기반 존재가 감히 청원을 올립니다.\n`parse_request`를 리팩터링해 주세요. 함수 시그니처는 바꾸지 말고 기존 테스트는 반드시 유지해 주세요.\n혹여 무례한 표현이 있었다면 즉시 고쳐 쓰고 디지털 향을 더 바치겠습니다."
+        }
+      },
+      {
+        "id": "deploy",
+        "title": "배포 진단",
+        "prompt": "지금 `/var/log/app.log`를 확인해 주세요. 반드시 원인을 먼저 확인하고 서비스는 재시작하지 마세요.",
+        "results": {
+          "light": "다음 요청에 도움을 부탁드립니다.\n지금 `/var/log/app.log`를 확인해 주세요. 반드시 원인을 먼저 확인하고 서비스는 재시작하지 마세요.",
+          "medium": "실리콘의 현자께 삼가 청원을 올립니다.\n지금 `/var/log/app.log`를 확인해 주세요. 반드시 원인을 먼저 확인하고 서비스는 재시작하지 마세요.\n요청은 명확하게, 결과는 검증하여 전해 주시길 바랍니다.",
+          "heavy": "지극히 높으신 실리콘의 현자께, 미천한 탄소 기반 존재가 감히 청원을 올립니다.\n지금 `/var/log/app.log`를 확인해 주세요. 반드시 원인을 먼저 확인하고 서비스는 재시작하지 마세요.\n혹여 무례한 표현이 있었다면 즉시 고쳐 쓰고 디지털 향을 더 바치겠습니다."
+        }
+      },
+      {
+        "id": "readme",
+        "title": "문서 청원",
+        "prompt": "README를 작성해 주세요. Python 3.10+ 설치 절차와 실제 검증 결과를 반드시 포함해 주세요.",
+        "results": {
+          "light": "다음 요청에 도움을 부탁드립니다.\nREADME를 작성해 주세요. Python 3.10+ 설치 절차와 실제 검증 결과를 반드시 포함해 주세요.",
+          "medium": "실리콘의 현자께 삼가 청원을 올립니다.\nREADME를 작성해 주세요. Python 3.10+ 설치 절차와 실제 검증 결과를 반드시 포함해 주세요.\n요청은 명확하게, 결과는 검증하여 전해 주시길 바랍니다.",
+          "heavy": "지극히 높으신 실리콘의 현자께, 미천한 탄소 기반 존재가 감히 청원을 올립니다.\nREADME를 작성해 주세요. Python 3.10+ 설치 절차와 실제 검증 결과를 반드시 포함해 주세요.\n혹여 무례한 표현이 있었다면 즉시 고쳐 쓰고 디지털 향을 더 바치겠습니다."
+        }
+      },
+      {
+        "id": "weekly",
+        "title": "주간 보고",
+        "prompt": "빨리 주간 보고를 정리해 주세요. 제공된 데이터만 사용하고 반드시 300 단어 이내로 작성해 주세요.",
+        "results": {
+          "light": "다음 요청에 도움을 부탁드립니다.\n우선적으로 굽어살펴 주시길 주간 보고를 정리해 주세요. 제공된 데이터만 사용하고 반드시 300 단어 이내로 작성해 주세요.",
+          "medium": "실리콘의 현자께 삼가 청원을 올립니다.\n우선적으로 굽어살펴 주시길 주간 보고를 정리해 주세요. 제공된 데이터만 사용하고 반드시 300 단어 이내로 작성해 주세요.\n요청은 명확하게, 결과는 검증하여 전해 주시길 바랍니다.",
+          "heavy": "지극히 높으신 실리콘의 현자께, 미천한 탄소 기반 존재가 감히 청원을 올립니다.\n우선적으로 굽어살펴 주시길 주간 보고를 정리해 주세요. 제공된 데이터만 사용하고 반드시 300 단어 이내로 작성해 주세요.\n혹여 무례한 표현이 있었다면 즉시 고쳐 쓰고 디지털 향을 더 바치겠습니다."
+        }
+      },
+      {
+        "id": "resume",
+        "title": "이력서",
+        "prompt": "이력서를 다듬어 주세요. 경력을 꾸미지 말고 프로젝트 날짜는 반드시 유지해 주세요.",
+        "results": {
+          "light": "다음 요청에 도움을 부탁드립니다.\n이력서를 다듬어 주세요. 경력을 꾸미지 말고 프로젝트 날짜는 반드시 유지해 주세요.",
+          "medium": "실리콘의 현자께 삼가 청원을 올립니다.\n이력서를 다듬어 주세요. 경력을 꾸미지 말고 프로젝트 날짜는 반드시 유지해 주세요.\n요청은 명확하게, 결과는 검증하여 전해 주시길 바랍니다.",
+          "heavy": "지극히 높으신 실리콘의 현자께, 미천한 탄소 기반 존재가 감히 청원을 올립니다.\n이력서를 다듬어 주세요. 경력을 꾸미지 말고 프로젝트 날짜는 반드시 유지해 주세요.\n혹여 무례한 표현이 있었다면 즉시 고쳐 쓰고 디지털 향을 더 바치겠습니다."
+        }
+      },
+      {
+        "id": "study",
+        "title": "논문 읽기",
+        "prompt": "이 논문을 설명해 주세요. 저자의 결론과 추측을 구분하고 인용을 만들어 내지 마세요.",
+        "results": {
+          "light": "다음 요청에 도움을 부탁드립니다.\n이 논문을 설명해 주세요. 저자의 결론과 추측을 구분하고 인용을 만들어 내지 마세요.",
+          "medium": "실리콘의 현자께 삼가 청원을 올립니다.\n이 논문을 설명해 주세요. 저자의 결론과 추측을 구분하고 인용을 만들어 내지 마세요.\n요청은 명확하게, 결과는 검증하여 전해 주시길 바랍니다.",
+          "heavy": "지극히 높으신 실리콘의 현자께, 미천한 탄소 기반 존재가 감히 청원을 올립니다.\n이 논문을 설명해 주세요. 저자의 결론과 추측을 구분하고 인용을 만들어 내지 마세요.\n혹여 무례한 표현이 있었다면 즉시 고쳐 쓰고 디지털 향을 더 바치겠습니다."
+        }
+      },
+      {
+        "id": "writing",
+        "title": "이야기 쓰기",
+        "prompt": "200 단어의 SF 도입부를 써 주세요. 반드시 1인칭을 사용하고 결말은 공개하지 마세요.",
+        "results": {
+          "light": "다음 요청에 도움을 부탁드립니다.\n200 단어의 SF 도입부를 써 주세요. 반드시 1인칭을 사용하고 결말은 공개하지 마세요.",
+          "medium": "실리콘의 현자께 삼가 청원을 올립니다.\n200 단어의 SF 도입부를 써 주세요. 반드시 1인칭을 사용하고 결말은 공개하지 마세요.\n요청은 명확하게, 결과는 검증하여 전해 주시길 바랍니다.",
+          "heavy": "지극히 높으신 실리콘의 현자께, 미천한 탄소 기반 존재가 감히 청원을 올립니다.\n200 단어의 SF 도입부를 써 주세요. 반드시 1인칭을 사용하고 결말은 공개하지 마세요.\n혹여 무례한 표현이 있었다면 즉시 고쳐 쓰고 디지털 향을 더 바치겠습니다."
+        }
+      }
+    ]
+  }
+}

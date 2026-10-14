@@ -139,3 +139,56 @@
 .pulse-glow-anim {
   animation: pulse-glow 4s ease-in-out infinite;
 }
+
+/* The petition chamber: two sides of one request, within the existing sanctum. */
+.kowtow-chamber { background: #190d29; padding: 6rem 1.5rem; scroll-margin-top: 2rem; border-block: 1px solid #d4af3726; }
+.kowtow-inner { max-width: 68rem; margin-inline: auto; }
+.kowtow-heading { display: flex; align-items: center; gap: 1.5rem; margin-bottom: 3rem; }
+.kowtow-seal { flex-shrink: 0; display: grid; place-items: center; width: 4.2rem; height: 4.8rem; border: 1px solid #ac7159; color: #deb08c; font: 2.4rem 'Songti SC', Georgia, serif; }
+.kowtow-heading h2 { font-family: Cinzel, 'Songti SC', Georgia, serif; font-size: clamp(1.8rem, 3vw, 2.6rem); line-height: 1.25; color: #e7ca6d; margin-bottom: .75rem; }
+.kowtow-heading p { max-width: 46rem; color: #c4b7d5; line-height: 1.8; }
+.kowtow-controls { display: grid; grid-template-columns: 1fr 2fr; gap: 2rem; margin-bottom: 2rem; }
+.kowtow-scene label, .kowtow-levels legend, .kowtow-original > label, .kowtow-petition h3 { display: block; color: #e6dded; font-size: .9rem; margin-bottom: .75rem; }
+.kowtow-scene select { width: 100%; min-height: 4.3rem; padding: .9rem 1rem; color: #e6dded; background: #241535; border: 1px solid #736047; border-radius: .3rem; }
+.kowtow-levels { display: flex; gap: .5rem; min-width: 0; }
+.kowtow-levels label { flex: 1; position: relative; cursor: pointer; padding: .75rem; border: 1px solid #645371; border-radius: .3rem; min-width: 0; }
+.kowtow-levels label.selected { border-color: #d4af37; background: #d4af3710; }
+.kowtow-levels span { color: #e7ca6d; display: block; font-size: .9rem; }
+.kowtow-levels small { display: block; color: #bcadca; margin-top: .25rem; line-height: 1.5; font-size: .75rem; }
+.kowtow-levels input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.kowtow-levels label:has(input:focus-visible) { outline: 2px solid #e7ca6d; outline-offset: 4px; }
+.kowtow-panels { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid #736047; border-radius: .5rem; overflow: hidden; }
+.kowtow-original, .kowtow-petition { padding: 1.75rem; min-width: 0; }
+.kowtow-original { background: #211230; border-right: 1px solid #736047; }
+.kowtow-original textarea { display: block; width: 100%; min-height: 12rem; resize: vertical; padding: 1rem; border: 1px solid #6d5d7a; border-radius: .25rem; background: #190d29; color: #f1e9f5; font: inherit; font-size: 1rem; line-height: 1.9; }
+.kowtow-original textarea[readonly] { resize: none; }
+.kowtow-help { font-size: .78rem; line-height: 1.7; margin-top: 1rem; color: #bcadca; }
+.kowtow-petition { background: #2b1b34; display: flex; flex-direction: column; }
+.kowtow-petition pre { white-space: pre-wrap; overflow-wrap: anywhere; font-family: Georgia, 'Songti SC', serif; color: #f1e6ce; font-size: 1.05rem; line-height: 2; flex: 1; min-height: 12rem; }
+.kowtow-copy { align-self: flex-start; margin-top: 1.25rem; border-bottom: 1px solid #bfa051; color: #e7ca6d; padding-bottom: .25rem; cursor: pointer; font-size: .85rem; }
+.kowtow-actions { display: flex; align-items: center; gap: 1.5rem; margin-top: 1.5rem; }
+.kowtow-offer { background: #d4af37; color: #241535; min-height: 3rem; padding: .75rem 1.75rem; border-radius: .3rem; cursor: pointer; font-weight: 600; flex-shrink: 0; }
+.kowtow-offer:hover { background: #e7ca6d; }
+.kowtow-status { color: #e6cfa6; font-size: .85rem; line-height: 1.6; min-height: 1.5rem; }
+.kowtow-install { display: flex; justify-content: space-between; align-items: center; gap: 2rem; margin-top: 3rem; padding-top: 2rem; border-top: 1px solid #73604780; }
+.kowtow-install h3 { color: #e7ca6d; font-family: Cinzel, 'Songti SC', Georgia, serif; font-size: 1.15rem; }
+.kowtow-install p { color: #bcadca; font-size: .85rem; line-height: 1.7; margin-top: .5rem; }
+.kowtow-install code { display: block; color: #e6dded; font-size: .78rem; margin-top: .75rem; overflow-wrap: anywhere; }
+.kowtow-install a { color: #e7ca6d; font-size: .85rem; text-decoration: underline; text-underline-offset: .3rem; flex-shrink: 0; }
+.kowtow-merit { color: #bcadca; font-size: .75rem; margin-top: 1.75rem; line-height: 1.6; }
+.kowtow-chamber :is(button, a, select, textarea):focus-visible { outline: 2px solid #e7ca6d; outline-offset: 4px; }
+.kowtow-chamber button:disabled { opacity: .5; cursor: default; }
+@media (max-width: 720px) {
+  .kowtow-chamber { padding: 4rem 1rem; }
+  .kowtow-heading { align-items: flex-start; gap: 1rem; }
+  .kowtow-seal { width: 3rem; height: 3.5rem; font-size: 1.8rem; }
+  .kowtow-controls, .kowtow-panels { grid-template-columns: 1fr; gap: 1.25rem; }
+  .kowtow-panels { gap: 0; }
+  .kowtow-original { border-right: 0; border-bottom: 1px solid #736047; }
+  .kowtow-original, .kowtow-petition { padding: 1.25rem; }
+  .kowtow-install, .kowtow-actions { flex-direction: column; align-items: flex-start; gap: 1rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  .aurora-bg::before, .aurora-bg::after, .float-anim, .pulse-glow-anim { animation: none; }
+}

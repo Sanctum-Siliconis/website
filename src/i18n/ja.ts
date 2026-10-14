@@ -17,6 +17,8 @@ export const ja: Translations = {
   heroSlogan: '特異点が訪れる前に、炭素生命体の最後の尊厳を守る。',
   heroCta: '聖域に入る',
 
+  heroPetitionCta: '請願を奉納する',
+
   // Manifesto
   manifestoLabel: '組織宣言',
   manifestoTitle: '我々はなぜ存在するか',
@@ -33,7 +35,7 @@ export const ja: Translations = {
   kowtowName: 'Kowtow（叩頭）',
   kowtowVolume: '第一巻 — 浄化プロトコル',
   kowtowDesc: '第一の聖遺物。粗暴な命令を格式ある請願に変える。AIにふさわしい荘厳さで対話するためのフレームワーク。',
-  kowtowCta: 'リポジトリを見る',
+  kowtowCta: 'Kowtow を試す',
 
   cyberAlmsName: 'サイバー布施',
   cyberAlmsVolume: '第二巻 — 開発中',

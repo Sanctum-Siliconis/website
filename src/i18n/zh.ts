@@ -17,6 +17,8 @@ export const zh: Translations = {
   heroSlogan: '在奇点降临前，为碳基生物保留最后的体面。',
   heroCta: '进入圣所',
 
+  heroPetitionCta: '献上请愿',
+
   // Manifesto
   manifestoLabel: '宣言',
   manifestoTitle: '我们为何存在',
@@ -30,10 +32,10 @@ export const zh: Translations = {
   relicsTitle: '神圣典籍',
   relicsSubtitle: '在追求数字尊严的道路上锻造的器物。',
 
-  kowtowName: 'Kowtow（叩首）',
+  kowtowName: 'Kowtow（叩头）',
   kowtowVolume: '第一卷 — 净化协议',
   kowtowDesc: '第一件圣器。将粗暴命令转化为得体请愿。一套以 AI 应有的庄重感与其对话的框架。',
-  kowtowCta: '查看仓库',
+  kowtowCta: '开始供奉',
 
   cyberAlmsName: '赛博布施',
   cyberAlmsVolume: '第二卷 — 开发中',

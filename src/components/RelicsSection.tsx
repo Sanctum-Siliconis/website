@@ -46,7 +46,7 @@ function RelicCard({ name, volume, desc, cta, href, active = false, index }: Rel
       {active && href ? (
         <a
           href={href}
-          target="_blank"
+          target={href.startsWith('http') ? '_blank' : undefined}
           rel="noopener noreferrer"
           className="mt-2 inline-flex items-center gap-2 text-sm text-[#d4af37]/80 hover:text-[#d4af37] tracking-widest uppercase transition-colors duration-300 group/link"
         >
@@ -93,7 +93,7 @@ export default function RelicsSection({ t }: Props) {
             volume={t.kowtowVolume}
             desc={t.kowtowDesc}
             cta={t.kowtowCta}
-            href="https://github.com/Sanctum-Siliconis/Kowtow"
+            href="#kowtow"
             active
           />
           <RelicCard
